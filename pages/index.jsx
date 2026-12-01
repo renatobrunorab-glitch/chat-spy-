@@ -1,3 +1,4 @@
+<script src="https://cdn.tailwindcss.com"></script>
 import React, { useState, useEffect } from 'react';
 import { ChevronRight, CheckCircle2, ShieldCheck, Zap, MessageSquare } from 'lucide-react';
 
